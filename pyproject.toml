@@ -1,0 +1,11 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+[project]
+name = "YazeedSulieman"
+version = "0.1.0"
+authors = [{name="Your Name", email="yazeed.suleiman0@gmail.com"}]
+description = "A tiny greeting package"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = []
